@@ -1,4 +1,4 @@
-const test = require('ava');
+const { default: test } = require('ava');
 const matchPropertyValue = require('../index.js');
 
 test('unicode-match-property-value-ecmascript', t => {
